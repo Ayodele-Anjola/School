@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SCHOOL PORTAL</title>
+  <script>
+    function verifyLogin(event) {
+      event.preventDefault();
+      const user = document.getElementById("username").value.trim();
+      const pass = document.getElementById("password").value.trim();
+      if (user === "Ayodele Anjola" && pass === "Henry Nancy") {
+        
+        window.location.href = "home.html";
+      } else {
+        alert("Incorrect username or password.");
+      }
+    }
+  </script>
+ <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom right, orange, magenta, purple);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+      width: 350px;
+    }
+
+    h1 {
+      color: white;
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+
+    input {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .student { background-color: #1976d2; }
+    .teacher { background-color: #009688; }
+    .register { background-color: #4caf50; }
+    .forgot { background-color: #e53935; }
+ </style>
+</head>
+<body>
+  <div class="container">
+    <h1>SCHOOL PORTAL</h1>
+
+    <div class="button-group">
+      <button class="btn student"><a href="student login.html"> 👨‍🎓 Student Login</button></a>
+      <button class="btn teacher"><a href="teacher login.html">👩‍🏫 Teacher Login</button></a>
+      <button class="btn register"><a href="register3.html">📝 Register</button></a>
+      <button class="btn forgot"><a href="forgot.html">🔐 Forgot Password</button>
+      <form action="login.php" method="POST">
+
+</form>
+    </div>
+  </div>
+</body>
+</html>
